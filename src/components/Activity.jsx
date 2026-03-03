@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Line } from 'react-chartjs-2';
 import {
   Chart as ChartJS,
@@ -24,6 +25,8 @@ ChartJS.register(
 );
 
 export default function Activity() {
+  const [isOpen, setIsOpen] = useState(false);
+
   const data = {
     labels: ['10:00', '12:00', '14:00', '16:00', '18:00', '20:00', '22:00'],
     datasets: [
@@ -75,10 +78,30 @@ export default function Activity() {
 
   return (
     <section id="activity">
-      <h2>Активность Чата</h2>
-      <div className="glass-card">
-        <div className={styles.chartWrapper}>
-          <Line data={data} options={options} />
+      <h2
+        onClick={() => setIsOpen(!isOpen)}
+        style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px' }}
+      >
+        Активность Чата
+        <span style={{
+          transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+          transition: 'transform 0.3s ease',
+          fontSize: '1.5rem'
+        }}>
+          ▼
+        </span>
+      </h2>
+
+      <div
+        style={{
+          display: isOpen ? 'block' : 'none',
+          animation: isOpen ? 'fadeIn 0.3s ease-out' : 'none'
+        }}
+      >
+        <div className="glass-card">
+          <div className={styles.chartWrapper}>
+            <Line data={data} options={options} />
+          </div>
         </div>
       </div>
     </section>
