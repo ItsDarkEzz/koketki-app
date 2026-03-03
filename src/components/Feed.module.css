@@ -1,0 +1,54 @@
+.searchBar {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  position: relative;
+}
+
+.searchInput {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--glass-border);
+  padding: 16px 24px;
+  border-radius: 30px;
+  color: #fff;
+  font-size: 1rem;
+  font-family: var(--font-body);
+  transition: all 0.3s;
+}
+
+.searchInput:focus {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 15px rgba(210, 76, 255, 0.2);
+}
+
+.messagesFeed {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.chatBubble {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 20px;
+  border-bottom-left-radius: 4px;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.chatHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+}
+
+.chatUser {
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+.chatTime {
+  opacity: 0.4;
+}

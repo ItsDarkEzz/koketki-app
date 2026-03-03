@@ -3,6 +3,8 @@ import Header from './components/Header';
 import ParticlesBackground from './components/ParticlesBackground';
 import Hero from './components/Hero';
 import Admins from './components/Admins';
+import Members from './components/Members';
+import Feed from './components/Feed';
 
 function App() {
   return (
@@ -12,6 +14,8 @@ function App() {
       <Layout>
         <Hero />
         <Admins />
+        <Members />
+        <Feed />
       </Layout>
     </>
   );
