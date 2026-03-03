@@ -1,6 +1,8 @@
 import Layout from './components/Layout';
 import Header from './components/Header';
 import ParticlesBackground from './components/ParticlesBackground';
+import Hero from './components/Hero';
+import Admins from './components/Admins';
 
 function App() {
   return (
@@ -8,10 +10,8 @@ function App() {
       <ParticlesBackground />
       <Header />
       <Layout>
-        <div style={{ paddingTop: "100px" }}>
-          <h1>KOKETKI</h1>
-          <p>App is running</p>
-        </div>
+        <Hero />
+        <Admins />
       </Layout>
     </>
   );
