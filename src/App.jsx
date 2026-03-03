@@ -5,6 +5,8 @@ import Hero from './components/Hero';
 import Admins from './components/Admins';
 import Members from './components/Members';
 import Feed from './components/Feed';
+import Activity from './components/Activity';
+import Footer from './components/Footer';
 
 function App() {
   return (
@@ -15,8 +17,10 @@ function App() {
         <Hero />
         <Admins />
         <Members />
+        <Activity />
         <Feed />
       </Layout>
+      <Footer />
     </>
   );
 }
