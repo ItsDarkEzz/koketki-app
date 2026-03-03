@@ -83,13 +83,6 @@ export default function Activity() {
         style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px' }}
       >
         Активность Чата
-        <span style={{
-          transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-          transition: 'transform 0.3s ease',
-          fontSize: '1.5rem'
-        }}>
-          ▼
-        </span>
       </h2>
 
       <div

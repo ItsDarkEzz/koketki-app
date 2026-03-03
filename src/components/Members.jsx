@@ -12,13 +12,6 @@ export default function Members() {
         style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px' }}
       >
         Топ Активных Кокеток
-        <span style={{
-          transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-          transition: 'transform 0.3s ease',
-          fontSize: '1.5rem'
-        }}>
-          ▼
-        </span>
       </h2>
 
       <div
