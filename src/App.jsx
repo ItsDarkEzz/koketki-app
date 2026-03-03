@@ -1,9 +1,11 @@
 import Layout from './components/Layout';
 import Header from './components/Header';
+import ParticlesBackground from './components/ParticlesBackground';
 
 function App() {
   return (
     <>
+      <ParticlesBackground />
       <Header />
       <Layout>
         <div style={{ paddingTop: "100px" }}>
