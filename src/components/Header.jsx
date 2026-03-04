@@ -14,7 +14,7 @@ export default function Header() {
     <header className={`${styles.header} ${scrolled ? styles.scrolled : ''}`}>
       <div className={styles.navContent}>
         <div className={styles.logo}>KOKETKI<span>.</span></div>
-        <a href="#" className={styles.btnJoinSmall}>Join Chat</a>
+        <a href="https://koketki-app.vercel.app/" className={styles.btnJoinSmall}>Join Chat</a>
       </div>
     </header>
   );
