@@ -17,7 +17,6 @@ function App() {
         <Hero />
         <Admins />
         <Members />
-        <Activity />
         <Feed />
       </Layout>
       <Footer />

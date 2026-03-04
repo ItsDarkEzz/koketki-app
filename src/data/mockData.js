@@ -7,10 +7,8 @@ export const members = [
 ];
 
 export const messages = [
-  { id: 1, user: "Tanya", text: "Девочки, кто сегодня идет на бранч? 🥂", time: "10:45" },
-  { id: 2, user: "Irina", text: "Новая коллекция просто огонь! 🔥", time: "10:48" },
-  { id: 3, user: "Elena", text: "Скиньте ссылку на тот магазин, плиз 🙏", time: "11:02" },
-  { id: 4, user: "Katya", text: "Всем чудесного дня и настроения! ✨", time: "11:15" },
-  { id: 5, user: "Dasha", text: "Как вам мой новый маникюр? 💅", time: "11:30" },
-  { id: 6, user: "Polina", text: "Сегодня вечером стрим? 🎤", time: "12:05" }
+  { id: 1, user: "Ванька", text: "умойся снегом", time: "10:45" },
+  { id: 2, user: "Янк", text: "глеб го бан", time: "10:48" },
+  { id: 3, user: "лелюсик", text: "поешь котлет", time: "11:02" },
+  { id: 4, user: "Шахриёр", text: "Кортес, кто кокетка", time: "11:15" }
 ];

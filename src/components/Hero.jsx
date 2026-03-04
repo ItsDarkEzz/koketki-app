@@ -9,7 +9,7 @@ export default function Hero() {
         <p className={styles.heroText}>
           Гламур, стиль и бесконечный поток эмоций. Стань частью элитного комьюнити уже сегодня.
         </p>
-        <a href="https://t.me" target="_blank" rel="noreferrer" className={styles.btnRef}>
+        <a href="https://t.me/+ihhZob7kzBk3YmFi" target="_blank" rel="noreferrer" className={styles.btnRef}>
           EXPLORE CHAT
         </a>
       </div>
