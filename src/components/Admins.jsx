@@ -26,9 +26,6 @@ export default function Admins() {
           </div>
           <span className={styles.adminRole}>Генерал-майор</span>
           <h3>Янк ✨</h3>
-          <p className={styles.adminQuote}>
-            "Создаем вайб, который невозможно забыть. Правила просты: сияй или уходи."
-          </p>
         </div>
 
         <div className="glass-card">
@@ -37,9 +34,6 @@ export default function Admins() {
           </div>
           <span className={styles.adminRole}>Полковник</span>
           <h3>Лелюсик</h3>
-          <p className={styles.adminQuote}>
-            "Здесь только позитив и поддержка. Хейтеры остаются за бортом."
-          </p>
         </div>
 
         <div className="glass-card">
@@ -48,9 +42,6 @@ export default function Admins() {
           </div>
           <span className={styles.adminRole}>Полковник</span>
           <h3>Ванька</h3>
-          <p className={styles.adminQuote}>
-            "Конченный"
-          </p>
         </div>
 
       </div>
